@@ -1,0 +1,23 @@
+package com.krunity.eventpulse.controller;
+
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/public")
+public class HealthCheckController {
+
+    @GetMapping("/health-check")
+    public String check()
+    {
+        return "OK";
+    }
+
+    @PostMapping("/post-check")
+    public String checkPost()
+    {
+        return "OK";
+    }
+}
